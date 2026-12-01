@@ -4,8 +4,13 @@
   "version": "v2.0.2",
   "commit_sha": "f184e6feda2dedf4ab2904b2c6016c7408869d44",
   "url": "https://github.com/dkershner6/aws-ssm-getparameters-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/dkershner6/aws-ssm-getparameters-action/v2.0.2/sha256-7cb8312eae73fa10f93402015a16d551935cc8ee6a1d1ba9410d9f8d130f5ea2.tar.gz",
+    "sha256": "7cb8312eae73fa10f93402015a16d551935cc8ee6a1d1ba9410d9f8d130f5ea2",
+    "size_bytes": 871858
+  }
 }
